@@ -1,0 +1,22 @@
+ import pandas as pd
+
+# Sample Netflix data create pannalam
+data = {
+    'Title': ['Stranger Things', 'Money Heist', 'Squid Game', 'Dark'],
+    'Genre': ['Sci-Fi', 'Thriller', 'Thriller', 'Mystery'],
+    'Rating': [8.7, 8.3, 8.0, 8.8],
+    'Watched': ['Yes', 'Yes', 'No', 'Yes']
+}
+
+# DataFrame ah maathu
+df = pd.DataFrame(data)
+
+print("🎬 My Netflix Watchlist")
+print(df)
+
+# Filter: Paakatha movies mattum
+print("\nTo Watch List:")
+print(df[df['Watched'] == 'No'])
+
+# Average rating
+print(f"\nAverage Rating: {df['Rating'].mean():.2f}")
